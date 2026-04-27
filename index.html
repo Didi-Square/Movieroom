@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movieroom</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HERO / DEFAULT PAGE -->
+    <section class="hero">
+        <h1>🎬 Movie Explorer</h1>
+        <p>Search and discover movies instantly</p>
+
+        <form id="searchForm">
+            <input type="text" id="searchInput" placeholder="Search movies...">
+            <button type="submit">Search</button>
+        </form>
+    </section>
+
+    <p id="message"></p>
+
+    <div id="moviesContainer"></div>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="closeBtn">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

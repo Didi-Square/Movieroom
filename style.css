@@ -1,0 +1,163 @@
+:root {
+    --bg: #0b0f19;
+    --card: #121826;
+    --accent: #7c3aed;
+    --text: #e5e7eb;
+    --muted: #9ca3af;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero input {
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    width: 220px;
+}
+
+.hero button {
+    padding: 12px 18px;
+    border-radius: 25px;
+    border: none;
+    background: var(--accent);
+    color: white;
+    cursor: pointer;
+}
+
+
+#moviesContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 30px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.movie {
+    background: var(--card);
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.movie h3 {
+    margin: 10px;
+}
+
+.movie p {
+    margin: 0 10px 15px;
+    color: var(--muted);
+}
+
+#message {
+    text-align: center;
+}
+
+.movie:hover {
+    transform: translateY(-5px);
+}
+
+.movie img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.hidden {
+    display: none;
+}
+
+.modal-content {
+    background: #0f172a;
+    color: white;
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 16px;
+    padding: 20px;
+    position: relative;
+}
+
+#closeBtn {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    line-height: 1;
+}
+
+#modalBody img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+#modalBody h2 {
+    margin: 0;
+}
+
+#modalBody p {
+    line-height: 1.6;
+    color: var(--muted);
+}
+
+/* @keyframes fadeIn {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+} */
+
+
+
+
+
+@media (max-width: 768px) {
+   #moviesContainer {
+        grid-template-columns: repeat(2, 1fr)
+    } 
+
+    .modal-content{
+        padding: 15px;
+    }
+
+    #closeBtn {
+        font-size: 24px;
+    }
+}
